@@ -827,7 +827,7 @@ draw();
 })();
 
 const leadBtn = document.createElement('a');
-leadBtn.href = 'https://yandex.ru';
+leadBtn.href = 'https://forms.yandex.ru/u/6b2a8878aeb35233b0eac0b3';
 leadBtn.target = '_blank';
 leadBtn.rel = 'noopener';
 leadBtn.textContent = 'Оставить заявку';
