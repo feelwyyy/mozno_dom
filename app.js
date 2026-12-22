@@ -826,3 +826,12 @@ draw();
   document.head.appendChild(mobStyle);
 })();
 
+const leadBtn = document.createElement('a');
+leadBtn.href = 'https://yandex.ru';
+leadBtn.target = '_blank';
+leadBtn.rel = 'noopener';
+leadBtn.textContent = 'Оставить заявку';
+leadBtn.style.cssText = 'position:fixed;right:20px;bottom:68px;z-index:55;background:#22362C;color:#fff;border:1px solid rgba(255,255,255,.25);padding:13px 18px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;box-shadow:0 8px 24px rgba(0,0,0,.22)';
+document.body.appendChild(leadBtn);
+
+
